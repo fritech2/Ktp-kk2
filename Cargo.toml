@@ -1,0 +1,9 @@
+[package]
+name = "ktp-kk"
+version = "0.1.0"
+edition = "2021"
+description = "Dummy KTP (NIK) & KK Generator for educational and software testing purposes"
+
+[[bin]]
+name = "ktpkk"
+path = "src/main.rs"
